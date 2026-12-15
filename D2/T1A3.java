@@ -1,8 +1,8 @@
 import java.util.Scanner;
 
-public class T2A1 {
+public class T1A3 {
     public static void main(String[] args) {
-        Scanner sc=new Scanner(System.in);
+         Scanner sc=new Scanner(System.in);
         System.out.println("Enter array size : ");
         int n=sc.nextInt();
         System.out.println("Enter array elements : ");
@@ -15,7 +15,7 @@ public class T2A1 {
                 for(int k=i;k<=j;k++){
                     System.out.print(arr[k]+" ");
                 }
-                System.out.println();
+                System.out.println("--"+i+" "+j);
             }
         }
     }
